@@ -16,4 +16,18 @@ Example: Below command will list all items in "myjar.jar"
 
       $ cat ~/.ssh/id_rsa.pub | pbcopy
 
+##  GIT 
+
+### Setting your GIT user name
+
+      $ git config --global.name "totoro"
+
+### Confirm your GIT user name
+
+      $ git config --global.name user.name
+
+### Command to figure out branches are on your remote
+
+      $ git remote show origin
+      $ totoro
 
