@@ -26,7 +26,7 @@ Example: Below command will list all items in "myjar.jar"
 
       $ git config --global.name user.name
 
-### Command to figure out branches are on your remote
+### Command to figure out branches that are on your remote
 
       $ git remote show origin
       $ totoro
