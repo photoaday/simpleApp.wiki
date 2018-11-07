@@ -31,3 +31,9 @@ Example: Below command will list all items in "myjar.jar"
       $ git remote show origin
       $ totoro
 
+### Remove GIT from a project (folder)
+Delete .git file used by GIT to track changes
+
+      $ rm -rf .git
+
+
