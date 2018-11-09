@@ -19,6 +19,7 @@ Example: Below command will list all items in "myjar.jar"
 ##  GIT 
 
 ### Setting your GIT user name
+    After running the below command, all future commits will show "totoro" as the user that made the commit.
 
       $ git config --global.name "totoro"
 
