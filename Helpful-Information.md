@@ -19,6 +19,7 @@ Example: Below command will list all items in "myjar.jar"
       $ cat ~/.ssh/id_rsa.pub | pbcopy
 
 ### View AWS Access Keys
+     Information on AWS credentials can be found here [AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-getting-started.html)
 
      $ cat ~/.aws/credentials
 
