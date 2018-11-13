@@ -1,3 +1,5 @@
+#### Most commands in this page were tested on Mac
+
 ### List Contents in a JAR:
 Command: 
  
@@ -15,6 +17,10 @@ Example: Below command will list all items in "myjar.jar"
 ### Copy SSH to clipboard
 
       $ cat ~/.ssh/id_rsa.pub | pbcopy
+
+### View AWS Access Keys
+
+     $ cat ~/.aws/credentials
 
 ##  GIT 
 
