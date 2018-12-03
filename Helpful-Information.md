@@ -45,3 +45,10 @@ Delete .git file used by GIT to track changes
       $ rm -rf .git
 
 
+## MAC Stuff
+
+### Access to external HD through Terminal
+      
+     $ cd /
+     $ cd Volumnes
+     $ cd ls -la (list all connected hard drives)
