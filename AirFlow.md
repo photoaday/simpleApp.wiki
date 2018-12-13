@@ -7,6 +7,6 @@ Fix was to run delete the file in $AIRFLOW_HOME/airflow-webserver.pid and then r
 
     $ airflow webserver -p {port#}
 
-Source: https://stackoverflow.com/questions/39073443/how-do-i-restart-airflow-webserver
+
 
 
